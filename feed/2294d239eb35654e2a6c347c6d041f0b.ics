@@ -3177,24 +3177,6 @@ DESCRIPTION:党课
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c86df97b019c84c682365763@schedule-calendar
-DTSTAMP:20261027T014543Z
-DTSTART:20261219T213000
-DTEND:20261219T214500
-SUMMARY:⏰ 待办提醒
-DESCRIPTION:已过期 23 条\n· 辩论稿\n· 法语物理单词复习\n·
-  调休\n· 下午有思政\n· 法语写作业\n· 法语复习国家\n·
-  买一个听写本\n· 拿快递\n· 复习法语\n· 买练习本\n· 
- 航概刷题\n· 看眼声乐课要用的歌\n· 复习法语加减法\n·
-  回去拿个黑裤子\n· 去主南308拿cahier\n…另有 8 条
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:PT0M
-ACTION:DISPLAY
-DESCRIPTION:⏰ 待办提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:810b5de1afa4106b3e364b6f@schedule-calendar
 DTSTAMP:20261027T014543Z
 DTSTART:20261220T213000
@@ -3325,6 +3307,24 @@ UID:1f8511e36b688f05e7b83bb6@schedule-calendar
 DTSTAMP:20261027T014543Z
 DTSTART:20261227T213000
 DTEND:20261227T214500
+SUMMARY:⏰ 待办提醒
+DESCRIPTION:已过期 23 条\n· 辩论稿\n· 法语物理单词复习\n·
+  调休\n· 下午有思政\n· 法语写作业\n· 法语复习国家\n·
+  买一个听写本\n· 拿快递\n· 复习法语\n· 买练习本\n· 
+ 航概刷题\n· 看眼声乐课要用的歌\n· 复习法语加减法\n·
+  回去拿个黑裤子\n· 去主南308拿cahier\n…另有 8 条
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:⏰ 待办提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:45933404ad591b34ef213932@schedule-calendar
+DTSTAMP:20261027T014543Z
+DTSTART:20261228T213000
+DTEND:20261228T214500
 SUMMARY:⏰ 待办提醒
 DESCRIPTION:已过期 23 条\n· 辩论稿\n· 法语物理单词复习\n·
   调休\n· 下午有思政\n· 法语写作业\n· 法语复习国家\n·
