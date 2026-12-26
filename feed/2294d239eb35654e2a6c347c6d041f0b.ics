@@ -3177,42 +3177,6 @@ DESCRIPTION:党课
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e4df3de800f499e6dac3d23d@schedule-calendar
-DTSTAMP:20261027T014543Z
-DTSTART:20261223T213000
-DTEND:20261223T214500
-SUMMARY:⏰ 待办提醒
-DESCRIPTION:已过期 23 条\n· 辩论稿\n· 法语物理单词复习\n·
-  调休\n· 下午有思政\n· 法语写作业\n· 法语复习国家\n·
-  买一个听写本\n· 拿快递\n· 复习法语\n· 买练习本\n· 
- 航概刷题\n· 看眼声乐课要用的歌\n· 复习法语加减法\n·
-  回去拿个黑裤子\n· 去主南308拿cahier\n…另有 8 条
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:PT0M
-ACTION:DISPLAY
-DESCRIPTION:⏰ 待办提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:31783451109ff5cc00fa07be@schedule-calendar
-DTSTAMP:20261027T014543Z
-DTSTART:20261224T213000
-DTEND:20261224T214500
-SUMMARY:⏰ 待办提醒
-DESCRIPTION:已过期 23 条\n· 辩论稿\n· 法语物理单词复习\n·
-  调休\n· 下午有思政\n· 法语写作业\n· 法语复习国家\n·
-  买一个听写本\n· 拿快递\n· 复习法语\n· 买练习本\n· 
- 航概刷题\n· 看眼声乐课要用的歌\n· 复习法语加减法\n·
-  回去拿个黑裤子\n· 去主南308拿cahier\n…另有 8 条
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:PT0M
-ACTION:DISPLAY
-DESCRIPTION:⏰ 待办提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:b9cb7f10fb997271a5d717d8@schedule-calendar
 DTSTAMP:20261027T014543Z
 DTSTART:20261225T213000
@@ -3325,6 +3289,42 @@ UID:c8cdf72f8d54c4c4f1f54fe9@schedule-calendar
 DTSTAMP:20261027T014543Z
 DTSTART:20261231T213000
 DTEND:20261231T214500
+SUMMARY:⏰ 待办提醒
+DESCRIPTION:已过期 23 条\n· 辩论稿\n· 法语物理单词复习\n·
+  调休\n· 下午有思政\n· 法语写作业\n· 法语复习国家\n·
+  买一个听写本\n· 拿快递\n· 复习法语\n· 买练习本\n· 
+ 航概刷题\n· 看眼声乐课要用的歌\n· 复习法语加减法\n·
+  回去拿个黑裤子\n· 去主南308拿cahier\n…另有 8 条
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:⏰ 待办提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e04eb0039034fb958523183@schedule-calendar
+DTSTAMP:20261027T014543Z
+DTSTART:20270101T213000
+DTEND:20270101T214500
+SUMMARY:⏰ 待办提醒
+DESCRIPTION:已过期 23 条\n· 辩论稿\n· 法语物理单词复习\n·
+  调休\n· 下午有思政\n· 法语写作业\n· 法语复习国家\n·
+  买一个听写本\n· 拿快递\n· 复习法语\n· 买练习本\n· 
+ 航概刷题\n· 看眼声乐课要用的歌\n· 复习法语加减法\n·
+  回去拿个黑裤子\n· 去主南308拿cahier\n…另有 8 条
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:⏰ 待办提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2395978c69173efef9eec42@schedule-calendar
+DTSTAMP:20261027T014543Z
+DTSTART:20270102T213000
+DTEND:20270102T214500
 SUMMARY:⏰ 待办提醒
 DESCRIPTION:已过期 23 条\n· 辩论稿\n· 法语物理单词复习\n·
   调休\n· 下午有思政\n· 法语写作业\n· 法语复习国家\n·
